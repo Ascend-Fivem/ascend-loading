@@ -16,3 +16,5 @@ loadscreen {
 
 loadscreen_cursor 'yes'
 loadscreen_manual_shutdown 'yes'
+
+provide 'qb-loading'
